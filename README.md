@@ -40,4 +40,4 @@ Create a Cloudflare Turnstile widget, set `TURNSTILE_SITE_KEY` and `TURNSTILE_SE
 - API key is never included in frontend code.
 
 For production across multiple instances or restarts, replace the in-memory limiter with Redis or the hosting provider's rate limiting.
-"# graincore" 
+"# graincore"
